@@ -1,0 +1,200 @@
+{
+  "project": "RIFTLINGS",
+  "region": "이슬의 정원 (Garden of Dew)",
+  "version": "1.0",
+  "approved_date": "2026-12-14",
+  "scope": "001–018, 개별 누끼 PNG 원본만",
+  "art_direction": {
+    "reference": "2026-12-14 19:09 듀미·바르코 시안",
+    "view": "좌향 3/4 측면, 2D 횡스크롤 기본 대기 포즈",
+    "face": "단순 타원형 눈, 절제된 표정",
+    "rendering": "2D RPG 카툰, 선명한 고유색 외곽선, 절제된 셀 셰이딩과 재질별 명암",
+    "grounding": "지상형은 바닥 접지, 부유형은 낮은 부유와 적절한 바닥 그림자",
+    "delivery": "캐릭터 1마리당 1개 투명 PNG, 합본 및 배경 포함 시안 제외",
+    "preservation": "선택된 원본의 파일명만 정리. 픽셀, 비율, 알파 및 그림자 원본 유지. 크기/앵커 정규화와 알파 외곽 정리는 미수행."
+  },
+  "monsters": [
+    {
+      "id": "001",
+      "name_ko": "듀미",
+      "file": "characters/001_dewmi.png",
+      "rarity": "N",
+      "role": "회복",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "5941c348c51ceee7ab9deb95db5fb44e791abbea8620d6ba78a0c711f8282353"
+    },
+    {
+      "id": "002",
+      "name_ko": "바르코",
+      "file": "characters/002_barko.png",
+      "rarity": "N",
+      "role": "방어",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "31dc7ee3180bd5c3ef7c06e47c61bc83fc5a41f3653675c902951d268976dd53"
+    },
+    {
+      "id": "003",
+      "name_ko": "루미프",
+      "file": "characters/003_lumif.png",
+      "rarity": "N",
+      "role": "기동",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "d38080b23c2f3b33444e68c4c1f06eac3ff64f2d45355ed2a1d1cb2dcd5b8d9b"
+    },
+    {
+      "id": "004",
+      "name_ko": "그루몽",
+      "file": "characters/004_grumong.png",
+      "rarity": "N",
+      "role": "공격",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "26e6ae8cd5f3698a1f8f57d63de52f619869f97de62dee6d2452ecb454258f8f"
+    },
+    {
+      "id": "005",
+      "name_ko": "모슬",
+      "file": "characters/005_mosl.png",
+      "rarity": "R",
+      "role": "방어",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "b0de9a752d3cf71d3f9dae939dc3332d6912abb27db4a3adcef1daca2afaef76"
+    },
+    {
+      "id": "006",
+      "name_ko": "포그릿",
+      "file": "characters/006_fogrit.png",
+      "rarity": "R",
+      "role": "독성",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "a1cda06b1e264c1f68b8e93d317f8d37565339725a3bbdac50c76b7bfbe9a61c"
+    },
+    {
+      "id": "007",
+      "name_ko": "니블",
+      "file": "characters/007_nibble.png",
+      "rarity": "N",
+      "role": "기동",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "95bdf735a14f282e8d38050ba552bd7a5ec019da158c9bffaa061c195662d94d"
+    },
+    {
+      "id": "008",
+      "name_ko": "페르노",
+      "file": "characters/008_ferno.png",
+      "rarity": "N",
+      "role": "공격",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "64203d0bcb95318f6c18d9bd6a781d9d79d7a00c7c6f885d47e0bacf24de111a"
+    },
+    {
+      "id": "009",
+      "name_ko": "벨로아",
+      "file": "characters/009_beloa.png",
+      "rarity": "R",
+      "role": "회복",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "aff74a0823bf52bbf6a4dadb87ad102b9fc29ddff0f660574cd7aad393083236"
+    },
+    {
+      "id": "010",
+      "name_ko": "허니크",
+      "file": "characters/010_honeyk.png",
+      "rarity": "R",
+      "role": "공격",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "f89832de59758bcf87ac6bf249698bb5dc3eb0437c8ddd27aa35e172c78e53c8"
+    },
+    {
+      "id": "011",
+      "name_ko": "가시르",
+      "file": "characters/011_gasir.png",
+      "rarity": "R",
+      "role": "반격",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "1e5b75d22952c73e1fffb6f06999eccdf9994960a43790760ebc9b25d9edf598"
+    },
+    {
+      "id": "012",
+      "name_ko": "네펠",
+      "file": "characters/012_nefel.png",
+      "rarity": "SR",
+      "role": "제어",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "943ef8c435dede9e55958c3540655920f032f39185185ad51c3078b6a0909537"
+    },
+    {
+      "id": "013",
+      "name_ko": "베르딘",
+      "file": "characters/013_verdin.png",
+      "rarity": "SR",
+      "role": "기동",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "ad49ba322fd03200c5cf6b69521d306969053fbbb09f6db469aa8ae24653aa58"
+    },
+    {
+      "id": "014",
+      "name_ko": "오르무",
+      "file": "characters/014_ormu.png",
+      "rarity": "SR",
+      "role": "방어",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "6d6151c0f68d241a58e184c324c381c0564b97873193c592d1c71a8f6c439f04"
+    },
+    {
+      "id": "015",
+      "name_ko": "만드라",
+      "file": "characters/015_mandra.png",
+      "rarity": "SR",
+      "role": "특수",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "6d72f14f27d8627bf36eaaaaab2b255669a54ff6d84972ef34ba7c230983ffee"
+    },
+    {
+      "id": "016",
+      "name_ko": "실바론",
+      "file": "characters/016_silvaron.png",
+      "rarity": "SSR",
+      "role": "공격",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "2ca16801e719d3d00b14195b0ce55f8a0d795a5d3f4799266f068d77187eaf25"
+    },
+    {
+      "id": "017",
+      "name_ko": "엘루네",
+      "file": "characters/017_elune.png",
+      "rarity": "SSR",
+      "role": "회복",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "6f4c00d9c93ffe7d656fcbb49887543c50b69924c0a26b811b362b1096f631a5"
+    },
+    {
+      "id": "018",
+      "name_ko": "테라모스",
+      "file": "characters/018_teramos.png",
+      "rarity": "UR",
+      "role": "방어",
+      "width": 1312,
+      "height": 1199,
+      "sha256": "5b2948bd38a7302a95fb92b36fd26b6cd4e2d0fc12a03c385ec51e36a6c81e22"
+    }
+  ],
+  "tagline": "A world beyond the rift.",
+  "brand_name_ko": "리프트링스"
+}

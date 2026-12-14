@@ -28,4 +28,16 @@
 - [아트 디렉션](docs/art-direction.md)
 - [몬스터 데이터](assets/garden-of-dew/manifest.json)
 
-원본 PNG는 승인된 v1.0 아카이브를 기준으로 관리한다. 이미지 파일의 저장소 반영 여부는 실제 파일 트리에서 확인한다. 게임 코드는 아직 개발 전이다.
+원본 PNG는 승인된 v1.0 아카이브를 기준으로 관리한다. 현재 저장소에는 명세 및 체크섬이 등록되어 있으며, PNG 원본 18장은 별도 아카이브에서 가져와야 한다. 게임 코드는 아직 개발 전이다.
+
+## 원본 이미지 가져오기
+승인된 ZIP을 내려받은 후 저장소 루트에서 실행한다.
+
+```sh
+python3 tools/import_garden_of_dew.py /path/to/RIFTLINGS_Garden_of_Dew_001-018_v1.0.zip
+git add assets/garden-of-dew/characters
+git commit -m "Add approved Garden of Dew original sprites"
+git push
+```
+
+스크립트는 18장 모두의 SHA-256을 확인한 다음 원본 파일을 그대로 복사한다.
