@@ -28,16 +28,14 @@
 - [아트 디렉션](docs/art-direction.md)
 - [몬스터 데이터](assets/garden-of-dew/manifest.json)
 
-원본 PNG는 승인된 v1.0 아카이브를 기준으로 관리한다. 현재 저장소에는 명세 및 체크섬이 등록되어 있으며, PNG 원본 18장은 별도 아카이브에서 가져와야 한다. 게임 코드는 아직 개발 전이다.
+원본 PNG 18장은 모두 [개별 캐릭터 폴더](assets/garden-of-dew/characters/)에 등록했다. 승인된 v1.0 아카이브와 Git blob SHA를 대조하여 바이트 일치 확인을 완료했다. 원본 비율, 알파 채널, 그림자를 그대로 보존했다. 합본 및 배경 일러스트는 제외했다. 게임 코드는 아직 개발 전이다.
 
-## 원본 이미지 가져오기
-승인된 ZIP을 내려받은 후 저장소 루트에서 실행한다.
+## 원본 복구
+보관된 v1.0 ZIP이 있다면 아래 명령으로 원본을 복구할 수 있다. 스크립트는 전체 SHA-256 검증 후 복사한다.
 
 ```sh
 python3 tools/import_garden_of_dew.py /path/to/RIFTLINGS_Garden_of_Dew_001-018_v1.0.zip
-git add assets/garden-of-dew/characters
-git commit -m "Add approved Garden of Dew original sprites"
-git push
 ```
 
-스크립트는 18장 모두의 SHA-256을 확인한 다음 원본 파일을 그대로 복사한다.
+## 다음 단계
+019번부터 잔향 도시의 몬스터 기획 및 제작을 진행한다. 기존 18종은 사용자 승인 없이 재생성하지 않는다.
